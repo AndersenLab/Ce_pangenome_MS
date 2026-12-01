@@ -59,7 +59,9 @@ This directory contains data for synonymous (Ks) and non-synonymous (Ka) diverge
 This directory contains data pertaining to *C. elegans* genomes assembled in this study, gene annotations, relatedness estimates, and wild strain sampling data.
 
 ### Contains
-- `annotation/`  
+- `annotation/`
+	- `140_strains_ALT_SNP_count.tsv`
+		- SNV counts for 140 *C. elegans* wild strains obtained from CaeNDR. 
 	- `140_wild_strains_IPR_CtypeLectins.tsv`
 		- C-type lectins defined by InterProScan (IPR) annotations.
 	- `140_wild_strains_IPR_cytochromeP450.tsv`

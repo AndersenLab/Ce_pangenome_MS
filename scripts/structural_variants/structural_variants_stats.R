@@ -116,7 +116,7 @@ sv_strain_count <- filt_calls %>% dplyr::distinct(strain,sv_type,type_count) %>%
 sv_strain_type_count <- filt_calls %>% dplyr::distinct(strain,sv_type,type_count) %>%
   dplyr::filter(strain != "CGC1")
 
-snps_per_strain <- readr::read_tsv("/vast/eande106/projects/Lance/THESIS_WORK/misc/henrique_lab/140_strains_ALT_SNP_count.tsv", col_names = c("strain","snp_count"))
+snps_per_strain <- readr::read_tsv("../../processed_data/genome_resources/annotation/140_strains_ALT_SNP_count.tsv", col_names = c("strain","snp_count"))
 
 sv_snp_strains <- sv_strain_count %>% dplyr::left_join(snps_per_strain, by = "strain") 
 
