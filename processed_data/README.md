@@ -189,13 +189,13 @@ This directory contains output from OrthoFinder and data related to pangenome ge
 This directory contains SV calls and related statistics and meta data.
 
 ### Contains
-- `141_over50_PASS_variants.tsv`
+- `141_over50_PASS_variants.tsv` - Large file. Publicly available on [AWS](https://https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/141_over50_PASS_variants.tsv)
 	- A long-formatted TSV of all SVs calls among wild strains and CGC1.
-- `141_SVs_merged.vcf`
+- `141_SVs_merged.vcf` - Large file. Publicly available on [AWS](https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/141_SVs_merged.vcf)
 	- A VCF file of SVs output from Jasmine.
 - `ECA3088_N2.paf`
 	- A PAF genome-genome alignment file of strain ECA3088 to the N2 reference strain to create SVbyEye plot for the large inversion on the right end of chromosome IV.
-- `Jasmine_merged_SVs.tsv`
+- `Jasmine_merged_SVs.tsv` - Large file. Publicly available on [AWS](https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/Jasmine_merged_SVs.tsv)
 	- A genotype matrix of SVs merged using Jasmine in a clean TSV format.
 - `PCA_hawaii_cluster.tsv`
 	- The list of 19 Hawaiian strains that cluster together in PCA. 
