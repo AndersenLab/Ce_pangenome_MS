@@ -189,7 +189,7 @@ This directory contains output from OrthoFinder and data related to pangenome ge
 This directory contains SV calls and related statistics and meta data.
 
 ### Contains
-- `141_over50_PASS_variants.tsv` - Large file. Publicly available on [AWS](https://https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/141_over50_PASS_variants.tsv)
+- `141_over50_PASS_variants.tsv` - Large file. Publicly available on [AWS](https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/141_over50_PASS_variants.tsv)
 	- A long-formatted TSV of all SVs calls among wild strains and CGC1.
 - `141_SVs_merged.vcf` - Large file. Publicly available on [AWS](https://caendr-open-access-data-bucket.s3.us-east-2.amazonaws.com/Ce_Pangenome_MS/141_SVs_merged.vcf)
 	- A VCF file of SVs output from Jasmine.
